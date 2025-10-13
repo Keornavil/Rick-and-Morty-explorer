@@ -19,7 +19,17 @@ Async/Await для работы с сетью
 Отображение изображения персонажа с закругленными углами.
 Имя, статус, species, type (если есть), gender, origin, location.
 Список эпизодов, в которых встречается персонаж.
-Прокрутка при длинном контенте через ScrollView.<img width="432" height="948" alt="Снимок экрана 2025-10-14 в 04 41 34" src="https://github.com/user-attachments/assets/62ed071c-a6e1-4c59-a9ab-eb18ba69ac20" />
-<img width="488" height="947" alt="Снимок экрана 2025-10-14 в 04 41 16" src="https://github.com/user-attachments/assets/ca848f9f-a7fc-4033-b939-35d34d8f9450" />
-<img width="466" height="960" alt="Снимок экрана 2025-10-14 в 04 40 37" src="https://github.com/user-attachments/assets/a2984486-eac1-411a-a580-1dd6d9b5d6df" />
-<img width="459" height="960" alt="Снимок экрана 2025-10-14 в 04 40 16" src="https://github.com/user-attachments/assets/ce67ab65-b981-480d-a801-ceb5971b25ec" />
+Прокрутка при длинном контенте через ScrollView.
+
+
+
+<img width="459" height="960" alt="Снимок экрана 2025-10-14 в 04 40 16" src="https://github.com/user-attachments/assets/1d2e3648-ccf3-40f1-bb2e-7fae6d41a257" />
+
+
+<img width="466" height="960" alt="Снимок экрана 2025-10-14 в 04 40 37" src="https://github.com/user-attachments/assets/a98d2558-8ea2-40b4-b341-9248a30e3633" />
+
+
+<img width="488" height="947" alt="Снимок экрана 2025-10-14 в 04 41 16" src="https://github.com/user-attachments/assets/a399c799-c82c-4ae4-a0b4-e02f9a4d93b9" />
+
+
+<img width="432" height="948" alt="Снимок экрана 2025-10-14 в 04 41 34" src="https://github.com/user-attachments/assets/a5d74e2e-136c-4bc7-90e6-a14c41bc2807" />
