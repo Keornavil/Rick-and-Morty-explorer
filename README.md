@@ -1,35 +1,59 @@
-# Rick-and-Morty-explorer
-Приложение на iOS, показывающее персонажей мультсериала Rick and Morty с использованием паттерна MVVM, SwiftUI и Combine. Позволяет фильтровать персонажей по статусу, искать по имени и просматривать детальную информацию о каждом персонаже.
+# Rick and Morty Explorer
 
-Технологии и паттерны
-Swift 5+
-UIKit + SwiftUI
-Combine для реактивного биндинга
-MVVM + Coordinator для навигации
-Repository/Store для управления данными
-Kingfisher для загрузки изображений
-Async/Await для работы с сетью
+Мобильное iOS-приложение для просмотра персонажей из [Rick and Morty API](https://rickandmortyapi.com/api/character).
 
-Главный экран (MainViewController)
-Список персонажей с изображением, именем и статусом.
-Поддержка поиска по имени.
-Фильтры по статусу (Alive, Dead, Unknown).
-При нажатии на ячейку открывается детальный экран.
-Детальный экран (DetailView)
-Отображение изображения персонажа с закругленными углами.
-Имя, статус, species, type (если есть), gender, origin, location.
-Список эпизодов, в которых встречается персонаж.
-Прокрутка при длинном контенте через ScrollView.
+## Технологии
+Компонент: Используется
+UI: UIKit (список) + SwiftUI (детальный экран)
+Архитектура: MVVM + Coordinator
+Связь ViewModel и View: Combine
+Сеть: URLSession (async/await)
+Загрузка изображений: Kingfisher (Swift Package Manager)
+Целевая платформа: iOS 18.6+
+Язык: Swift 5
 
+## Основной функционал
+Список персонажей:
+- отображение списка на главном экране
+- поля: имя, статус, изображение
+- динамическая подсветка карточек по статусу персонажа
 
+Поиск и фильтрация:
+- поиск по имени персонажа
+- фильтрация по статусу (`All`, `Alive`, `Dead`, `Unknown`)
 
-<img width="459" height="960" alt="Снимок экрана 2025-10-14 в 04 40 16" src="https://github.com/user-attachments/assets/1d2e3648-ccf3-40f1-bb2e-7fae6d41a257" />
+Детальный экран:
+- переход по нажатию на персонажа
+- подробная информация: имя, статус, вид, тип, пол, origin, location, эпизоды
+- загрузка изображения с индикатором (`ProgressView`)
 
+Данные:
+- загрузка списка персонажей из `https://rickandmortyapi.com/api/character`
+- декодирование JSON через `Decodable`
 
-<img width="466" height="960" alt="Снимок экрана 2025-10-14 в 04 40 37" src="https://github.com/user-attachments/assets/a98d2558-8ea2-40b4-b341-9248a30e3633" />
+## Структура проекта
+- `Rick and Morty exp/MainModule` - главный экран (UIKit)
+- `Rick and Morty exp/MainModule/ViewModel` - логика списка и фильтров
+- `Rick and Morty exp/MainModule/Model` - модели персонажей и store
+- `Rick and Morty exp/DetailModule` - детальный экран (SwiftUI)
+- `Rick and Morty exp/Service Layer` - сеть и репозиторий
+- `Rick and Morty exp/Coordinator.swift` - навигация между экранами
+- `Rick and Morty exp/AssemblyModuleBuilder.swift` - сборка модулей
 
+## Как запустить
+1. Открой `Rick and Morty exp.xcodeproj` в Xcode.
+2. Дождись загрузки Swift Package зависимостей.
+3. Выбери iOS Simulator (iOS 18.6+).
+4. Нажми `Run`.
 
-<img width="488" height="947" alt="Снимок экрана 2025-10-14 в 04 41 16" src="https://github.com/user-attachments/assets/a399c799-c82c-4ae4-a0b4-e02f9a4d93b9" />
+## Скриншоты
+![Главный экран](Images/MainList.png)
+![Поиск по имени](Images/SearchByName.png)
+![Меню фильтра](Images/FilterMenu.png)
+![Результат фильтрации](Images/FilteredList.png)
+![Детальный экран](Images/DetailScreen.png)
 
-
-<img width="432" height="948" alt="Снимок экрана 2025-10-14 в 04 41 34" src="https://github.com/user-attachments/assets/a5d74e2e-136c-4bc7-90e6-a14c41bc2807" />
+## Что можно улучшить
+- добавить кастомный push-переход между списком и деталями
+- добавить явный loading-state для главного списка
+- добавить unit-тесты для `MainViewModel` и `CharactersRepository`
